@@ -5,7 +5,7 @@
   <p>To use it, scan the sensor.</p>
   <h2>Freestyle Libre 2</h2>
   <p>There are different variants of Freestyle Libre 2 sensors. All of them are fully supported by Juggluco. They can be activated, scanned and the glucose values can be received via Bluetooth.</p>
-  <p>Scan the sensor via NFC to use it. You need to force close the app previously used with sensor and turn off Freestyle reader.</p>
+  <p>Scan the sensor via NFC to use it. You need to force stop the app previously used with sensor and turn off Freestyle reader.</p>
   <h2>Freestyle Libre 3</h2>
   <p>Also fully supported. Both the European and the USA variant.</p>
   <p>If you want to take over a sensor from Abbott's Libre 3 app or be able to return the connection of the sensor to Abbott's app, you need to enter your Libreview account information in Left menu→Settings→Exchange data→ Libreview and press "Get Account ID"→From Libreview. If you only want to use a sensor with Juggluco, you can enter an arbitrary number under "Get Account ID". Hereafter you need to scan the Libre 3 sensor. You can only effectively scan a Libre 3 sensor when it was activated with the same Libreview account ID as when it is later scanned.</p>
