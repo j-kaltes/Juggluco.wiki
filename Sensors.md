@@ -1,4 +1,3 @@
-  <h1>Sensors</h1>
   <p>Here is a lists sensors that can be used with Juggluco. All sensors can be configured in the phone version of Juggluco to directly connect with a Wear OS watch, so you can receive glucose values on your watch, while leaving your phone home.</p>
   <h2>Freestyle Libre 0</h2>
   <p>The first Freestyle Libre sensor that can only be scanned via NFC. Juggluco can scan and activate these sensors. They are only partly supported. The values can be displayed, saved and send to Libreview, but for statistics screen in Juggluco the values received via Bluetooth are used. The web server can also be used to receive the scans and history values, but they are not send by the glucose broadcasts or used for Nightscout.</p>
