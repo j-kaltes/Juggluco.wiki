@@ -16,7 +16,7 @@
   <p>To use a sensor, press in Juggluco left menu→Photo and scan the data matrix on the package.</p>
   <p>Force close the app previously used with the sensor.</p>
   <h2>Dexcom G7</h2>
-  <p>Works with Dexcom G7. Someone should test whether is also works with Dexcom One+.</p>
+  <p>Works with Dexcom G7. One user reported that Dexcom One+ didn't work with Juggluco.</p>
   <p>You can return back to the original app by terminating the sensor in Juggluco (left menu→Sensor→Terminate) and starting the other app (and entering the pin code).</p>
   <p>To use a Dexcom G7 with Juggluco, you scan the data matrix on the applicator with left menu→Photo. Put other used Dexcom sensors out of Bluetooth reach and turn off apps and devices that were previously connected with the sensor or turn off Bluetooth of the previous device.</p>
   <p>You have to agree to pair the sensor and if you are too late you have to wait another 5 minutes. So keep the display on.</p>
