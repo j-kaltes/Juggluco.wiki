@@ -22,4 +22,4 @@
   <p>You have to agree to pair the sensor and if you are too late you have to wait another 5 minutes. So keep the display on.</p>
   <p>If you want to directly connect the sensor with a WearOS watch, you can also turn on left menu→Watch→WearOS config→<i>Direct sensor-watch connection</i>, before scanning the applicator data matrix. Switching between devices is difficult for this sensor.</p>
 <h2>Dexcom ONE+</h2>
-<p>With Dexcom ONE+ it works exactly the same way as Dexcom G7.</p>
+<p>With Dexcom ONE+ it works exactly the same way as with Dexcom G7.</p>
