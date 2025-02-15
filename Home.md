@@ -8,7 +8,7 @@ When recording an activity the battery empties very fast. A few month ago the wa
 Juggluco can be connected with multiple Wear OS watches at the same time. Both Watches from the same and different companies can be used together. (When adding Watch 7 after Watch 4, the Galaxy Wearable app didn't connect with Watch 4 anymore, but after a factory reset and some more problems it worked again.)
 Samsung Galaxy watches higher than watch 4 are worse then Watch 4: They only receive a glucose value very 2 minutes instead of every minute.
 ## TicWatch Pro
-A 30 Euro second hands exemplar functions as well as Watch 4 when directly connected with Libre 2 sensors, except when it is moved very little. When moving very little while I am asleep, Bluetooth of the watch is turned off. This means that it will lose contact with both the sensor and the phone. Putting the watch on the charger helps against this.
+A 30 Euro second hands exemplar functions as well as Watch 4 when directly connected with Libre 2 sensors, except when it is moved very little. When moving very little while I am asleep, Bluetooth of the watch is turned off. This means that it will lose contact with both the sensor and the phone. Putting the watch on the charger helps against this. Sleep analysis doesn't work on TicWatch Pro, so it doesn't matter.
 Also the following command can help:
 ```bash
 adb shell dumpsys deviceidle disable
