@@ -11,7 +11,7 @@
   <p>If you want to take over a sensor from Abbott's Libre 3 app or be able to return the connection of the sensor to Abbott's app, you need to enter your Libreview account information in Left menu→Settings→Exchange data→ Libreview and press "Get Account ID"→From Libreview. If you only want to use a sensor with Juggluco, you can enter an arbitrary number under "Get Account ID". Hereafter you need to scan the Libre 3 sensor. You can only effectively scan a Libre 3 sensor when it was activated with the same Libreview account ID as when it is later scanned.</p>
   <p>You always need to make sure that the app previously used with the sensor isn't running.</p>
   <h2>Sibionics GS1SB</h2>
-  <p>There exists different types of Sibionics sensors and only one works with Juggluco. The information leaflet calls it GS1Sb. This site shows the same package:</p>
+  <p>There are several types of Sibionics sensors and only one works with Juggluco. The information leaflet calls it GS1Sb. This site shows the same package:</p>
   <p><a href="https://zhongce.sina.com.cn/iframe/article/view/175921/">https://zhongce.sina.com.cn/iframe/article/view/175921/</a></p>
   <p>To use a sensor, press in Juggluco left menu→Photo and scan the data matrix on the package.</p>
   <p>Force close the app previously used with the sensor.</p>
