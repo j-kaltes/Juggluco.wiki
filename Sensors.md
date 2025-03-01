@@ -20,6 +20,7 @@
   <p>You can return back to the original app by terminating the sensor in Juggluco (left menu→Sensor→Terminate) and starting the other app (and entering the pin code).</p>
   <p>To use a Dexcom G7 with Juggluco, you scan the data matrix on the applicator with left menu→Photo. Put other used Dexcom sensors out of Bluetooth reach and turn off apps and devices that were previously connected with the sensor or turn off Bluetooth of the previous device.</p>
   <p>You have to agree to pair the sensor and if you are too late you have to wait another 5 minutes. So keep the display on.</p>
+<p>When directly connected with Samsung Galaxy Watch 4 or 7 you don't need to agree to pair the sensor.</p>
   <p>If you want to directly connect the sensor with a WearOS watch, you can also turn on left menu→Watch→WearOS config→<i>Direct sensor-watch connection</i>, before scanning the applicator data matrix. Switching between devices is difficult for this sensor.</p>
 <h2>Dexcom ONE+</h2>
 <p>With Dexcom ONE+ it works exactly the same way as with Dexcom G7.</p>
