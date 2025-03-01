@@ -14,7 +14,7 @@
   <p>There are several types of Sibionics sensors and only one works with Juggluco. The information leaflet calls it GS1Sb. This site shows the same package:</p>
   <p><a href="https://zhongce.sina.com.cn/iframe/article/view/175921/">https://zhongce.sina.com.cn/iframe/article/view/175921/</a></p>
   <p>To use a sensor, press in Juggluco left menu→Photo and scan the data matrix on the package.</p>
-  <p>Force close the app previously used with the sensor.</p>
+  <p>Force stop the app previously used with the sensor.</p>
   <h2>Dexcom G7</h2>
   <p>Works with Dexcom G7.</p>
   <p>You can return back to the original app by terminating the sensor in Juggluco (left menu→Sensor→Terminate) and starting the other app (and entering the pin code).</p>
