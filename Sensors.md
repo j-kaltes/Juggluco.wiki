@@ -13,9 +13,9 @@
   <h2>Sibionics GS1SB</h2>
 Juggluco works with Sibionics GS1Sb. Before Juggluco 9.3.0, it only
 worked with a <a href="https://zhongce.sina.com.cn/iframe/article/view/175921/">Chinese
-market variant</a>. Juggluco 9.3.0 and later can also be used with
+market variant</a>.  Juggluco 9.3.0 and later can also be used with
 the <a href="https://guide.sibionics.com/cgm-app">European variant</a>
-and <a href="https://hematonix.ru/">Hematonix</a>.</p>
+and <a href="https://hematonix.ru/">Hematonix</a>.</p><p> </p>
 <p>To use a sensor, press in Juggluco left menu→Photo and scan the data matrix on the package.</p>
 <p>Force stop the app previously used with the sensor.</p>
   <h2>Dexcom G7</h2>
