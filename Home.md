@@ -27,4 +27,4 @@ Directly connecting **Xiaomi smartwatch 2** can also be problematic:
 * https://www.reddit.com/user/Fabulous_Quality_807/
 * https://github.com/j-kaltes/Juggluco/issues/206
 
-Juggluco also works with other TicWatches, but has the same problem of Bluetooth being turned off during sleep.
+Juggluco also works with other **TicWatch**es, but has the same problem of Bluetooth being turned off during sleep.
