@@ -18,6 +18,11 @@ the <a href="https://guide.sibionics.com/cgm-app">European variant</a>
 and <a href="https://hematonix.ru/">Hematonix</a>.</p><p> </p>
 <p>To use a sensor, press in Juggluco left menu→Photo and scan the data matrix on the package.</p>
 <p>Force stop the app previously used with the sensor.</p>
+<h2>Sibionics 2</h2>
+<p> There are different types of Sibionics 2 sensors and Juggluco is reported to work with some of them. A screenshot of package of a transmitter and a sensor that are reported to work is displayed below:
+<p>
+<img src="https://github.com/user-attachments/assets/fe41b264-edb9-497c-9492-5ea48e1cc64f" alt="Transmitter">
+<img src="https://github.com/user-attachments/assets/61463f38-c2ef-4245-8aba-ac00dae49357" alt="Sensors">
   <h2>Dexcom G7</h2>
   <p>Works with Dexcom G7.</p>
   <p>You can return back to the original app by terminating the sensor in Juggluco (left menu→Sensor→Terminate) and starting the other app (and entering the pin code).</p>
