@@ -19,6 +19,8 @@ https://www.juggluco.nl/JugglucoWearOS/install/adb.html
 
 When directly connected with a Libre 3 it only receives every 2 minutes instead of every minute a glucose value from the sensor. When new the battery capacity is 415mAh.
 ## Other Watches
+Here is a list of all WearOS watches that can run Juggluco according to Google Play: https://www.juggluco.nl/JugglucoWearOS/watches.html
+
 Juggluco is reported to work well with various **Pixel Watch**es.
 
 Directly connecting with the sensor is reported not to work with **OnePlus Watch 2** (OPWWE231): https://github.com/j-kaltes/Juggluco/issues/283
