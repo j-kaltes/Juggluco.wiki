@@ -18,6 +18,11 @@ https://dontkillmyapp.com/general
 https://www.juggluco.nl/JugglucoWearOS/install/adb.html   
 
 When directly connected with a Libre 3 it only receives every 2 minutes instead of every minute a glucose value from the sensor. When new the battery capacity is 415mAh.
+
+## OnePlus Watch 3 (OPWWE251)
+This watch works very well with Juggluco. It has a very good battery life and quite stable connection while connecting directly to Libre 2 or Libre 3.
+With phone-sensor connection it can last up to 3 days. 
+
 ## Other Watches
 Here is a list of all WearOS watches that can run Juggluco according to Google Play: https://www.juggluco.nl/JugglucoWearOS/watches.html
 
