@@ -32,3 +32,11 @@ and <a href="https://hematonix.ru/">Hematonix</a>.</p><p> </p>
   <p>If you want to directly connect the sensor with a WearOS watch, you can also turn on left menu→Watch→WearOS config→<i>Direct sensor-watch connection</i>, before scanning the applicator data matrix. Switching between devices is difficult for this sensor.</p>
 <h2>Dexcom ONE+</h2>
 <p>With Dexcom ONE+ it works exactly the same way as with Dexcom G7.</p>
+<h2><a href="https://www.accu-chek.co.uk/products/smartguide-cgm">Accu-Chek SmartGuide</a></h2>
+<p>Sensor works with Juggluco 10.2.0 and higher. To use it scan the data matrix on the blue cap with left menu→Photo and enter the PIN when asked. As with all sensors other apps used with the sensor should be force stopped.
+The phone version of Juggluco worked well with the sensor when running on arm64 Android 8 and Android 14.
+Under arm32 it did work well under an old Android 4.2 phone on which an Android 13 custom rom was placed, but it didn’t work on an Android 5 phone still running Android 5.</p>
+<p>The WearOS version worked well with this sensor when running on Samsung Galaxy Watch 4 and 7.
+It didn’t work on a TicWatch Pro. It was very difficult to enter the pin because the keypad was closed before I had entered the pin or the enter-key or even before starting typing. I managed a few time to enter the whole pin including the enter-key, but even then it didn’t work. 
+Other sensors work well with the TicWatch Pro.</p>
+<p>The main advantage of the Accu-Chek SmartGuide sensor is that you can get a free test exemplar in some countries. The main disadvantages are its gigantic size (even larger than Libre 2), the need to be calibrated and even then it is less accurate than Libre 3.</p>
