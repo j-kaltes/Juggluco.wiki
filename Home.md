@@ -11,7 +11,10 @@ Samsung Galaxy Watch7 is good at forming a connection with the glucose sensor, b
 Normally, the Freestyle Libre sensor sends a glucose value every minute and the receiving app only waits.  Watch 5-7/ultra somehow isn’t able to receive the second glucose value and disconnects. This means that Juggluco has to reconnect every minute, thereby draining the battery. When the battery is 100% full, the SM-L300 predicts 15 hours remaining when the sensor is directly connected to the watch.<br>
 <img width="432" height="432" alt="Available" src="https://github.com/user-attachments/assets/8080515c-6510-465e-a37f-3c3c4e0650ab" />
 
-This is only a problem of sensors that send every minute a glucose value: Accu-Check SmartGuide sends only every 5 minute a glucose value, and that value is received very 5 minute without disconnecting. Dexcom G7/ONE+ disconnects also on phones after every glucose value.
+This is only a problem of sensors that send every minute a glucose value: Accu-Check SmartGuide sends only every 5 minute a glucose value, and that value is received very 5 minute without disconnecting. Dexcom G7/ONE+ disconnects also on phones after every glucose value.</p><p>
+Also, the sensor uses more electricity because of the constantly re-connections, meaning that a Libre 3+  sensor ends (for example) after 13 days instead of 15 days. Such sensor with an empty battery will give constant status=133 connection errors under WearOS and can no longer be scanned with the phone.
+If you want to use the sensor for the full period, you can either take another watch, only connect the sensor directly with the watch when it is really needed or take Accu-Chek SmartGuide sensors.
+This problem is shared by Samsung Galaxy Watch 5 to Ultra.
 ## TicWatch Pro
 A 30 Euro second hands exemplar functions as well as Watch 4 when directly connected with Libre 2 sensors, except when it is moved very little. When moving very little while I am asleep, Bluetooth of the watch is turned off. This means that it will lose contact with both the sensor and the phone. Putting the watch on the charger helps against this. Sleep analysis doesn't work on TicWatch Pro, so it doesn't matter.
 Also the following command can help:
