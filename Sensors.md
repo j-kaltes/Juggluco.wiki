@@ -1,4 +1,4 @@
-  <p>Here is a lists sensors that can be used with Juggluco. All sensors can be configured in the phone version of Juggluco to directly connect with a Wear OS watch, so you can receive glucose values on your watch, while leaving your phone home.</p>
+  <p>Here is a lists sensors that can be used with Juggluco. See also <a href="https://www.juggluco.nl/Juggluco/sensors">https://www.juggluco.nl/Juggluco/sensors</a>. All sensors, except Libre 0, can be configured in the phone version of Juggluco to directly connect with a Wear OS watch, so you can receive glucose values on your watch, while leaving your phone home.</p>
   <h2>Freestyle Libre 0</h2>
   <p>The first Freestyle Libre sensor that can only be scanned via NFC. Juggluco can scan and activate these sensors. They are only partly supported. The values can be displayed, saved and send to Libreview, but for statistics screen in Juggluco the values received via Bluetooth are used. The web server can also be used to receive the scans and history values, but they are not send by the glucose broadcasts or used for Nightscout.</p>
   <p>The 14 days US Freestyle Libre sensor can be used with Juggluco.</p>
@@ -41,3 +41,7 @@ It didn’t work on a TicWatch Pro. It was very difficult to enter the pin becau
 Other sensors work well with the TicWatch Pro.</p>
 <p>The main advantage of the Accu-Chek SmartGuide sensor is that you can get a free test exemplar in some countries. The main disadvantages are its gigantic size (even larger than Libre 2), the need to be calibrated and even then it is less accurate than Libre 3.</p>
 <p>Another plus point is that when you have a phone or watch to which the sensor can connect, the Bluetooth connection is very stable. Which is also needed because it sends only 1 value every 5 minute. Missing one means that you are looking at a 10 minutes old value (a gap that will be filled in later).</p>
+<h2>CareSens Air</h2>
+<p>
+See: <a href="https://www.juggluco.nl/Juggluco/sensors/#air">https://www.juggluco.nl/Juggluco/sensors/#air</a>
+</p>
