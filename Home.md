@@ -28,11 +28,11 @@ When directly connected with a Libre 3 it only receives every 2 minutes instead 
 ## OnePlus Watch 3 (OPWWE251)
 This watch works very well with Juggluco. It has a very good battery life and quite stable connection while connecting directly to Libre 2 or Libre 3.
 With phone-sensor connection it can last up to 3 days. 
-
+## Pixel Watch 3
+I have no personal experience, but others say that Pixel watches work well with Juggluco:
+https://insulinclub.de/index.php?thread/37012-pixel-watch-beurteilung-von-mir
 ## Other Watches
 Here is a list of all WearOS watches that can run Juggluco according to Google Play: https://www.juggluco.nl/JugglucoWearOS/watches.html
-
-Juggluco is reported to work well with various **Pixel Watch**es.
 
 Directly connecting with the sensor is reported not to work with **OnePlus Watch 2** (OPWWE231): https://github.com/j-kaltes/Juggluco/issues/283
 
