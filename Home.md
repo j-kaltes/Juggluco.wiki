@@ -47,7 +47,7 @@ Because of this, the best watch you can currently get (and that for a low price)
 
 Juggluco works very well on this watch. 
 Juggluco on that watch easily connects directly with the sensor and runs for hours without disconnecting.
-If you want to keep Juggluco running during sleep, you need to switch off "Auto hibernation" in the watch settings under battery.
+If you want to keep Juggluco running during sleep, you need to switch off _"Auto hibernation"_ in the watch settings under battery.
 ## Pixel Watch 3
 I have no personal experience, but others say that Pixel watches work well with Juggluco:
 https://insulinclub.de/index.php?thread/37012-pixel-watch-beurteilung-von-mir
