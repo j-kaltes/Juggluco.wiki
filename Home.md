@@ -33,12 +33,12 @@ With phone-sensor connection it can last up to 3 days.
 This watch is the OnePlus watch 3, but smaller:
 
 OnePlus Watch 3 43mm  
-Size: 43.2mm x 43.2mm x 11mm(excluding PPG)  
+Size: 43.2mm x 43.2mm x 11mm (excluding PPG)  
 Screen Size: 1.32 inches  
 (https://www.oneplus.com/global/oneplus-watch-3-43mm/specs)
 
 OnePlus Watch 3  
-Size: 46.6mm(excluding lugs)*47.6mm*11.75mm(excluding sensor area)  
+Size: 46.6mm (excluding lugs) x 47.6mm x 11.75mm (excluding sensor area)  
 Screen Size: 1.50 inches  
 (https://www.oneplus.com/global/oneplus-watch-3/specs)
 
