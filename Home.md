@@ -47,6 +47,17 @@ Because of this, the best watch you can currently get (and that for a low price)
 
 This watch allows Juggluco to run without difficulty. Juggluco on that watch easily connects directly with the sensor and runs for hours without disconnecting.
 If you want to keep Juggluco running during sleep, you need to switch off _"Auto hibernation"_ in the watch settings under battery.
+
+An advantage of this watch is that it can connect to the computer via USB, this making it easier to give Juggluco permission display over other apps via adb:
+```sh
+adb shell pm grant tk.glucodata android.permission.SYSTEM_ALERT_WINDOW
+```
+With this permission Juggluco can display a glucose value above other apps. On other watches this floating glucose can also be displayed above the workout screen that gives information about the currently recorded activity, like speed and distance:
+
+<img width="350" height="350" alt="Floating glucose while walking" src="https://www.juggluco.nl/Juggluco/walk.png" />
+
+On OnePlus Watch 3 43mm that doesn't work. Floating Glucose is displayed above all apps and even displayed above the app by which you start the workout, but is not visible when the activity is started. They probably use a special non-WearOS way of displaying it.
+There are only two options: use another activity recording app like Strava or Google fit, or return the watch.
 ## Pixel Watch 3
 I have no personal experience, but others say that Pixel watches work well with Juggluco:
 https://insulinclub.de/index.php?thread/37012-pixel-watch-beurteilung-von-mir
