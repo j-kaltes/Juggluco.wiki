@@ -45,8 +45,7 @@ Screen Size: 1.50 inches
 And this has consequences: The battery of the smaller version has the common capacity of 354 mAh (https://www.gsmarena.com/oneplus_watch_3_43mm-13957.php), while the larger watch has the gigantic battery capacity of 648 mAh (https://www.gsmarena.com/oneplus_watch_3-13668.php) and the predicted battery life of the smaller version is halved. Also, the wrist temperature sensor is missing in the smaller version, and GPS seems not to be Dual band.
 Because of this, the best watch you can currently get (and that for a low price) is the larger version.
 
-Juggluco works very well on this watch. 
-Juggluco on that watch easily connects directly with the sensor and runs for hours without disconnecting.
+This watch allows Juggluco to run without difficulty. Juggluco on that watch easily connects directly with the sensor and runs for hours without disconnecting.
 If you want to keep Juggluco running during sleep, you need to switch off _"Auto hibernation"_ in the watch settings under battery.
 ## Pixel Watch 3
 I have no personal experience, but others say that Pixel watches work well with Juggluco:
