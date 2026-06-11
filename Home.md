@@ -57,7 +57,7 @@ With this permission Juggluco can display a glucose value above other apps. On o
 <img width="350" height="350" alt="Floating glucose while walking" src="https://www.juggluco.nl/Juggluco/walk.png" />
 
 On OnePlus Watch 3 43mm that doesn't work. Floating Glucose is displayed above all apps and even displayed above the app by which you start the workout, but is not visible when the activity is started. They probably use a special non-WearOS way of displaying it.
-There are only two options: use another activity recording app like Strava or Google fit, or return the watch.
+Workout apps like Strava and Google fit are too restricted, but for running and cycling you can use [Ghostracer](https://play.google.com/store/apps/details?id=com.bravetheskies.ghostracer) which allow you to configure the display all kinds of activity variables. The other alternative is to return the watch.
 ## Pixel Watch 3
 I have no personal experience, but others say that Pixel watches work well with Juggluco:
 https://insulinclub.de/index.php?thread/37012-pixel-watch-beurteilung-von-mir
