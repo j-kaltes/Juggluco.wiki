@@ -48,7 +48,7 @@ Because of this, the best watch you can currently get (and that for a low price)
 This watch allows Juggluco to run without difficulty. Juggluco on that watch easily connects directly with the sensor and runs for hours without disconnecting.
 If you want to keep Juggluco running during sleep, you need to switch off _"Auto hibernation"_ in the watch settings under battery.
 
-An advantage of this watch is that it can connect to the computer via USB, this making it easier to give Juggluco permission display over other apps via adb:
+An advantage of this watch is that it can connect to the computer via USB, this making it easier to give Juggluco to permission display over other apps via adb:
 ```sh
 adb shell pm grant tk.glucodata android.permission.SYSTEM_ALERT_WINDOW
 ```
